@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "surge-crash-detection"
+version = "0.1.0"
+description = "Intraday surge-event crash warning research for US equities"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "python-dotenv>=1.0,<2",
+  "matplotlib>=3.9,<4",
+  "tzdata>=2024.1",
+  "boto3>=1.35,<2",
+  "pandas>=2.2,<3",
+]
+
+[project.optional-dependencies]
+validation = ["pandas-market-calendars>=5,<6"]
+modeling = ["scikit-learn==1.5.1", "lightgbm>=4,<5", "joblib>=1.4,<2", "psutil>=5.9,<8"]
+research = ["pyarrow>=15,<27", "scipy>=1.11,<2", "xgboost>=2,<4", "torch>=2.5,<3"]
+dev = [
+  "pytest>=8,<10",
+  "ruff>=0.9,<1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/surge_crash_detection"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

@@ -1,0 +1,24 @@
+# Primary/secondary PIT universe policy confirmed on 2026-10-04.
+# Prior active-only and v1-v4 universe snapshots remain historical artifacts.
+version = "2026-10-04-pit-v4-primary-policy"
+market = "stocks"
+locale = "us"
+membership_policy = "v4_ready_primary_only"
+membership_resolution_status = "primary_policy_final_manual_review_retained_for_sensitivity"
+primary_universe_file = "data/interim/massive/pit_universe/20261004_policy/primary_universe_ready.csv"
+secondary_universe_file = "data/interim/massive/pit_universe/20261004_policy/secondary_universe_manual_review.csv"
+secondary_analysis_policy = "exclude_from_primary_retain_for_sensitivity"
+# Proposed as of 2026-10-03; rolling Basic access requires a fresh check before collection.
+research_start_et = "2024-10-07"
+research_end_et = "2026-10-02"
+first_required_previous_session_et = "2024-10-04"
+included_security_types = ["CS", "ADRC"]
+restrict_primary_exchanges = false
+timezone = "America/New_York"
+observation_start = "04:00"
+observation_end_exclusive = "16:00"
+surge_return_threshold = 0.50
+surge_band_lower_bounds = [0.50, 1.00, 2.00]
+surge_band_upper_bounds_exclusive = [1.00, 2.00]
+price_basis = "consistent_split_adjusted"
+crash_definition_status = "not_defined"

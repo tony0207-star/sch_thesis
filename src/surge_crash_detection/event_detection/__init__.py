@@ -1,0 +1,1 @@
+"""Intraday surge event detection."""

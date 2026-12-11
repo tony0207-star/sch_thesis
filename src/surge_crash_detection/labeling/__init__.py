@@ -1,0 +1,1 @@
+"""Future-outcome label construction."""

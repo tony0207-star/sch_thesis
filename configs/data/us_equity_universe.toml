@@ -1,0 +1,99 @@
+# Official code/description pairs verified with /v3/reference/tickers/types on 2026-10-02.
+# Runtime definitions must match; unknown or changed definitions go to review.
+version = "2026-10-02-v1"
+
+[types.CS]
+description = "Common Stock"
+decision = "include"
+
+[types.OS]
+description = "Ordinary Shares"
+decision = "include"
+
+[types.ADRC]
+description = "American Depository Receipt Common"
+decision = "pending_adr"
+
+[types.PFD]
+description = "Preferred Stock"
+decision = "exclude"
+
+[types.WARRANT]
+description = "Warrant"
+decision = "exclude"
+
+[types.RIGHT]
+description = "Rights"
+decision = "exclude"
+
+[types.BOND]
+description = "Corporate Bond"
+decision = "exclude"
+
+[types.ETF]
+description = "Exchange Traded Fund"
+decision = "exclude"
+
+[types.ETN]
+description = "Exchange Traded Note"
+decision = "exclude"
+
+[types.ETV]
+description = "Exchange Traded Vehicle"
+decision = "exclude"
+
+[types.SP]
+description = "Structured Product"
+decision = "exclude"
+
+[types.ADRP]
+description = "American Depository Receipt Preferred"
+decision = "exclude"
+
+[types.ADRW]
+description = "American Depository Receipt Warrants"
+decision = "exclude"
+
+[types.ADRR]
+description = "American Depository Receipt Rights"
+decision = "exclude"
+
+[types.FUND]
+description = "Fund"
+decision = "exclude"
+
+[types.BASKET]
+description = "Basket"
+decision = "exclude"
+
+[types.UNIT]
+description = "Unit"
+decision = "exclude"
+
+[types.LT]
+description = "Liquidating Trust"
+decision = "exclude"
+
+[types.GDR]
+description = "Global Depository Receipts"
+decision = "review"
+
+[types.OTHER]
+description = "Other Security Type"
+decision = "review"
+
+[types.NYRS]
+description = "New York Registry Shares"
+decision = "review"
+
+[types.AGEN]
+description = "Agency Bond"
+decision = "exclude"
+
+[types.EQLK]
+description = "Equity Linked Bond"
+decision = "exclude"
+
+[types.ETS]
+description = "Single-security ETF"
+decision = "exclude"

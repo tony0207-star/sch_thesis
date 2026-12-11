@@ -1,0 +1,73 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+/secrets/
+/credentials/
+/configs/local/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local datasets and generated runs: private research files
+/data/
+/outputs/
+
+# Model artifacts
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+
+# Python environments, builds, caches, and coverage
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+*.log
+
+# Editor and OS local files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.swp
+*.tmp
+*.tsbuildinfo
+/web/frontend/node_modules/
+/web/frontend/dist/
+/web/.run/
+/.tmp/
+
+# Paper build products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+/results/
+/thesis_*/
+/paper/
+/.pytest-work*/
